@@ -5,6 +5,8 @@ All notable changes to this project will be documented in this file.
 ## [1.1.2] - 2026-12-29
 ### Fixed
 - Leave `course` and `speed` out of stations that do not report them. Both were sent as 0. Newer versions of `@tak-ps/node-cot` in CloudTAK write a 0 to the CoT, so every station would have shown as stopped and heading north
+### Changed
+- Update dependencies: `@tak-ps/etl` 11.6.0, `eslint` 10.17.0, `typescript-eslint` 8.79.0 and `tsx` 4.23.18. `npm audit` reports 0 vulnerabilities
 
 ## [1.1.1] - 2026-11-24
 ### Changed
