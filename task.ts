@@ -297,11 +297,12 @@ export function refreshIntervalMs(refreshSeconds: number, stationCount: number):
 
 /**
  * Whether a station has to be requested: there is no data, or it is older than the refresh interval,
- * and the previous request was not within the retry delay.
+ * and, if the previous request failed, the retry delay has passed. A successful request does not delay
+ * the next one, so a refresh interval below the retry delay is honored.
  */
-export function needsFetch(state: { fetchedAt?: number; lastAttempt: number }, now: number, refreshMs: number): boolean {
+export function needsFetch(state: { fetchedAt?: number; lastAttempt: number; failed?: boolean }, now: number, refreshMs: number): boolean {
     const due = state.fetchedAt === undefined || now - state.fetchedAt >= refreshMs;
-    return due && now - state.lastAttempt >= FETCH_RETRY_MS;
+    return due && (!state.failed || now - state.lastAttempt >= FETCH_RETRY_MS);
 }
 
 /**

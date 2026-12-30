@@ -192,6 +192,20 @@ test('every station is requested again after the refresh interval, within the co
     assert.equal(stub.inFlight.max, 2);
 });
 
+test('a REFRESH_INTERVAL below 60 seconds requests the stations again at that interval', async (t) => {
+    const stub = await stubbedTask(t, all, { REFRESH_INTERVAL: 30 });
+    await stub.task.control();
+    assert.equal(stub.requests.length, 7);
+    at(t, NOW + 15_000);
+    await stub.task.control();
+    assert.equal(stub.requests.length, 7, 'not due after 15 s');
+    at(t, NOW + 30_000);
+    await stub.task.control();
+    assert.equal(stub.requests.length, 14, 'due again after 30 s, not 60 s');
+    at(t, NOW + 60_000);
+    await stub.task.control();
+    assert.equal(stub.requests.length, 21);
+});
 test('a failing station keeps its cached marker and is retried after a minute', async (t) => {
     const stub = await stubbedTask(t, all);
     await stub.task.control();

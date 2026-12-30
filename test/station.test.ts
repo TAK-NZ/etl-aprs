@@ -308,13 +308,21 @@ test('needsFetch reuses the cache until the refresh interval has passed', () => 
 
 test('needsFetch waits after a failed request', () => {
     const now = 5_000_000;
-    assert.equal(needsFetch({ fetchedAt: undefined, lastAttempt: now - 10_000 }, now, 60_000), false);
-    assert.equal(needsFetch({ fetchedAt: undefined, lastAttempt: now - FETCH_RETRY_MS }, now, 60_000), true);
+    assert.equal(needsFetch({ fetchedAt: undefined, lastAttempt: now - 10_000, failed: true }, now, 60_000), false);
+    assert.equal(needsFetch({ fetchedAt: undefined, lastAttempt: now - FETCH_RETRY_MS, failed: true }, now, 60_000), true);
     // Stale data and a failed refresh: try again only after the retry delay
-    assert.equal(needsFetch({ fetchedAt: now - 700_000, lastAttempt: now - 5_000 }, now, 60_000), false);
-    assert.equal(needsFetch({ fetchedAt: now - 700_000, lastAttempt: now - FETCH_RETRY_MS }, now, 60_000), true);
+    assert.equal(needsFetch({ fetchedAt: now - 700_000, lastAttempt: now - 5_000, failed: true }, now, 60_000), false);
+    assert.equal(needsFetch({ fetchedAt: now - 700_000, lastAttempt: now - FETCH_RETRY_MS, failed: true }, now, 60_000), true);
+    // A failure after a recent success still waits, even when the refresh interval is shorter
+    assert.equal(needsFetch({ fetchedAt: now - 30_000, lastAttempt: now - 15_000, failed: true }, now, 30_000), false);
 });
-
+test('needsFetch honors a refresh interval shorter than the retry delay after a success', () => {
+    const fetchedAt = 1_000_000;
+    const state = { fetchedAt, lastAttempt: fetchedAt, failed: false };
+    assert.equal(needsFetch(state, fetchedAt + 29_999, 30_000), false);
+    assert.equal(needsFetch(state, fetchedAt + 30_000, 30_000), true);
+    assert.equal(needsFetch(state, fetchedAt + 15_000, 15_000), true);
+});
 test('formatRelativeAgo writes ages in words', () => {
     assert.equal(formatRelativeAgo(-5000), 'less than a minute ago');
     assert.equal(formatRelativeAgo(59_999), 'less than a minute ago');
