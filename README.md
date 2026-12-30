@@ -4,7 +4,7 @@
 ## Overview
 This ETL plots the newest position of each APRS station on a list that you maintain, for example the callsigns of your team's radios and trackers. It looks up each station on the [aprs.me](https://aprs.me) API and sends it to TAK as a Cursor-on-Target (CoT) marker.
 
-Version 2.0.0 replaces the APRS-IS stream with an area filter of versions 1.x. See the [CHANGELOG](CHANGELOG.md) for how to upgrade a layer.
+Version 2.0 replaces the APRS-IS stream with an area filter of versions 1.x. See the [CHANGELOG](CHANGELOG.md) for how to upgrade a layer.
 
 ## How it works
 - CloudTAK runs the task every 15 seconds.

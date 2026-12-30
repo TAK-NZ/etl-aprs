@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [2.0.0] - 2026-12-30
+## [2.0.1] - 2026-12-30
 ### Added
 - Station list `APRS_STATIONS`. Each entry is one APRS callsign with an optional `CallSign`, `CoTType` and `IconsetPath`, as in etl-inreach. `IconsetPath` has the icon picker of CloudTAK (`@widget: icon`) and accepts the `<iconset uid>/<folder>/<name>` it stores
 - Settings `API_URL` (default `https://aprs.me/api/v1`, a self-hosted proxy with the same `/callsign/{call}` answer works), `REFRESH_INTERVAL` (60 seconds, at least 15), `MAX_AGE_MINUTES` (120, 5 to 1440) and `REQUEST_CONCURRENCY` (4, 1 to 10)
