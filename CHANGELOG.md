@@ -2,6 +2,9 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.2] - 2026-12-30
+### Changed
+- The default `COT_TYPE` is the 2525D/E symbol code `13031000001107000000` instead of `a-f-G-I-U-T-r`. The CoT library turns a numeric symbol code on the `type` property into the CoT type `a-f-G` and adds the symbol code to the `__milsym` and `__milicon` details. A layer that already stores its own `COT_TYPE` keeps it.
 ## [2.0.1] - 2026-12-30
 ### Added
 - Station list `APRS_STATIONS`. Each entry is one APRS callsign with an optional `CallSign`, `CoTType` and `IconsetPath`, as in etl-inreach. `IconsetPath` has the icon picker of CloudTAK (`@widget: icon`) and accepts the `<iconset uid>/<folder>/<name>` it stores

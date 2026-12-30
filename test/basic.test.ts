@@ -44,7 +44,7 @@ test('Incoming Input schema', async () => {
     assert.equal(schema.properties.REQUEST_CONCURRENCY.default, 4);
     assert.equal(schema.properties.REQUEST_CONCURRENCY.minimum, 1);
     assert.equal(schema.properties.REQUEST_CONCURRENCY.maximum, 10);
-    assert.equal(schema.properties.COT_TYPE.default, 'a-f-G-I-U-T-r');
+    assert.equal(schema.properties.COT_TYPE.default, '13031000001107000000');
     assert.equal(schema.properties.DEBUG.type, 'boolean');
     assert.equal(schema.properties.DEBUG.default, false);
 });

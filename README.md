@@ -55,7 +55,7 @@ Add the stations to `APRS_STATIONS`:
 | `REFRESH_INTERVAL` | Seconds between requests for the same station. At least 15. Raised to the number of stations if that is higher | `60` |
 | `MAX_AGE_MINUTES` | A station that was last heard with a position longer ago than this is not shown. 5 to 1440 | `120` |
 | `REQUEST_CONCURRENCY` | Requests to aprs.me at the same time, 1 to 10 | `4` |
-| `COT_TYPE` | CoT type for stations without a `CoTType` | `a-f-G-I-U-T-r` |
+| `COT_TYPE` | CoT type, or a 20 digit 2525D/E symbol code (SIDC), for stations without a `CoTType` | `13031000001107000000` |
 | `DEBUG` | Log every request and the plan of each run | `false` |
 
 ### Layer settings

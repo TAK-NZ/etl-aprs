@@ -72,8 +72,8 @@ const Env = Type.Object({
         maximum: 10
     }),
     'COT_TYPE': Type.String({
-        description: 'Default CoT type for APRS stations',
-        default: 'a-f-G-I-U-T-r'
+        description: 'Default CoT type or numeric 2525D/E symbol code (SIDC) for APRS stations',
+        default: '13031000001107000000'
     }),
     'DEBUG': Type.Boolean({
         description: 'Enable debug logging',
