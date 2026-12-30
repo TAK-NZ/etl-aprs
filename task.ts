@@ -57,6 +57,19 @@ const APRSFrame = Type.Object({
     raw: Type.Optional(Type.String())
 });
 
+/**
+ * `course` (degrees) and `speed` (m/s) of a station.
+ * An unknown value is left out. CloudTAK reads `null` (which is how `NaN` is sent) as 0,
+ * and a 0 is drawn as due north or stopped.
+ * In APRS a course of 000 means unknown, due north is 360.
+ */
+export function trackProperties(course?: number, speed?: number): { course?: number; speed?: number } {
+    return {
+        ...(Number.isFinite(course) && course !== 0 ? { course } : {}),
+        ...(Number.isFinite(speed) ? { speed: Number(speed) * 0.514444 } : {})
+    };
+}
+
 export default class Task extends ETL {
     static name = 'etl-aprs';
     static flow = [DataFlowType.Incoming];
@@ -244,8 +257,7 @@ export default class Task extends ETL {
                         callsign: `${callsign} (APRS)`,
                         time: station.lastSeen.toISOString(),
                         start: station.lastSeen.toISOString(),
-                        course: station.course || 0,
-                        speed: station.speed ? station.speed * 0.514444 : 0,
+                        ...trackProperties(station.course, station.speed),
                         icon: 'ad78aafb-83a6-4c07-b2b9-a897a8b6a38f:Shapes/triangle',
                         remarks,
                         metadata: station
