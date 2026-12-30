@@ -1,0 +1,38 @@
+{
+  "data": {
+    "id": "13331f96-8d2c-b35d-a246-9bd11661224b",
+    "message": null,
+    "position": {
+      "altitude": 203.0,
+      "longitude": 173.24,
+      "latitude": -41.33
+    },
+    "timestamp": null,
+    "path": "WIDE1-1,qAR,ZL2ARG-1",
+    "symbol": {
+      "code": "[",
+      "table_id": "/"
+    },
+    "comment": "",
+    "data_type": "position_with_message",
+    "destination": "APZRDF",
+    "received_at": "2026-12-30T01:18:22Z",
+    "has_position": true,
+    "weather": null,
+    "base_callsign": "ZL1BFG",
+    "information_field": "=/cD1Dz:P>[  C/A=000203",
+    "sender": "ZL1BFG-7",
+    "ssid": "7",
+    "callsign": "ZL1BFG-7",
+    "inserted_at": "2026-12-30T01:18:22Z",
+    "updated_at": "2026-12-30T01:18:22Z",
+    "region": null,
+    "raw_packet": "ZL1BFG-7>APZRDF,WIDE1-1,qAR,ZL2ARG-1:=/cD1Dz:P>[  C/A=000203",
+    "aprs_messaging": true,
+    "equipment": {
+      "device_model": "Experimental",
+      "device_vendor": "Unknown",
+      "device_identifier": "APZRDF"
+    }
+  }
+}

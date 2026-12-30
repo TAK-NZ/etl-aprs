@@ -1,0 +1,41 @@
+{
+  "data": {
+    "id": "2878e5c9-05a5-76b5-7c00-3cdd7aafa053",
+    "message": null,
+    "position": {
+      "speed": 0.0,
+      "course": 50,
+      "altitude": 59.05511811,
+      "latitude": -43.54,
+      "longitude": 172.62
+    },
+    "timestamp": null,
+    "path": "MARLY-1,WIDE1*,WIDE2,qAS,ZL2BAU-10",
+    "symbol": {
+      "code": "j",
+      "table_id": "/"
+    },
+    "comment": "`_%",
+    "data_type": "mic_e",
+    "destination": "TS32T0",
+    "received_at": "2026-12-30T00:43:40Z",
+    "has_position": true,
+    "weather": null,
+    "base_callsign": "ZL3TOY",
+    "information_field": "`dA0l Nj/`\"4)}_%",
+    "sender": "ZL3TOY-12",
+    "ssid": "12",
+    "callsign": "ZL3TOY-12",
+    "inserted_at": "2026-12-30T00:43:40Z",
+    "updated_at": "2026-12-30T00:43:40Z",
+    "region": null,
+    "raw_packet": "ZL3TOY-12>TS32T0,MARLY-1,WIDE1*,WIDE2,qAS,ZL2BAU-10:`dA0l Nj/`\"4)}_%",
+    "aprs_messaging": false,
+    "equipment": {
+      "device_model": "FTM-400",
+      "device_vendor": "Yaesu",
+      "device_class": "rig",
+      "device_identifier": "APY400"
+    }
+  }
+}

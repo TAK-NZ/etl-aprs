@@ -17,3 +17,15 @@ test('a course of 000 is unknown, 360 is due north', () => {
     assert.deepEqual(trackProperties(0, 0), { speed: 0 });
     assert.deepEqual(trackProperties(360, 10), { course: 360, speed: 5.14444 });
 });
+
+test('a course is only kept for a station that moves', () => {
+    assert.deepEqual(trackProperties(50, 0), { speed: 0 });
+    assert.deepEqual(trackProperties(360, 0.5), { speed: 0.5 * 0.514444 });
+    assert.deepEqual(trackProperties(152, 2.9960194991849343), { course: 152, speed: 2.9960194991849343 * 0.514444 });
+    assert.deepEqual(trackProperties(90, 1), { course: 90, speed: 0.514444 });
+});
+
+test('a course without a speed is dropped', () => {
+    assert.deepEqual(trackProperties(209, undefined), {});
+    assert.deepEqual(trackProperties(209, NaN), {});
+});

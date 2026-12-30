@@ -1,0 +1,40 @@
+{
+  "data": {
+    "id": "a7f320ed-c2b2-a757-0c42-8fda4e49f424",
+    "message": null,
+    "position": {
+      "speed": 47.0,
+      "course": 209,
+      "latitude": -42.6,
+      "longitude": 172.77
+    },
+    "timestamp": null,
+    "path": "MARLY-1,WIDE1*,WIDE2,qAS,ZL2BAU-10",
+    "symbol": {
+      "code": "j",
+      "table_id": "/"
+    },
+    "comment": "A=00110935C Fortuner",
+    "data_type": "position",
+    "destination": "APOTU0",
+    "received_at": "2026-12-30T01:16:40Z",
+    "has_position": true,
+    "weather": null,
+    "base_callsign": "ZL3GA",
+    "information_field": "!4236.00S/17246.20Ej209/047/A=00110935C Fortuner",
+    "sender": "ZL3GA-9",
+    "ssid": "9",
+    "callsign": "ZL3GA-9",
+    "inserted_at": "2026-12-30T01:16:40Z",
+    "updated_at": "2026-12-30T01:16:40Z",
+    "region": null,
+    "raw_packet": "ZL3GA-9>APOTU0,MARLY-1,WIDE1*,WIDE2,qAS,ZL2BAU-10:!4236.00S/17246.20Ej209/047/A=00110935C Fortuner",
+    "aprs_messaging": false,
+    "equipment": {
+      "device_model": "OpenTracker",
+      "device_vendor": "Argent Data Systems",
+      "device_class": "tracker",
+      "device_identifier": "APOTU0"
+    }
+  }
+}

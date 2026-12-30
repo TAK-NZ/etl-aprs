@@ -1,0 +1,41 @@
+{
+  "data": {
+    "id": "9b29f333-e277-f792-6799-2b7f45facc48",
+    "message": null,
+    "position": {
+      "speed": 16.0,
+      "course": 216,
+      "altitude": 39.0,
+      "longitude": 172.97,
+      "latitude": -41.1
+    },
+    "timestamp": "1798593064",
+    "path": "ZL2ARG-1,WIDE1*,WIDE2-1,qAO,ZL2KB-10",
+    "symbol": {
+      "code": ">",
+      "table_id": "/"
+    },
+    "comment": "LEXUS RX450h 4WD Hybrid - Black SUV SE",
+    "data_type": "timestamped_position",
+    "destination": "APTT4",
+    "received_at": "2026-12-30T01:14:04Z",
+    "has_position": true,
+    "weather": null,
+    "base_callsign": "ZL3SV",
+    "information_field": "/011104h4106.00S/17258.20E>216/016LEXUS RX450h 4WD Hybrid - Black SUV SE/A=000039",
+    "sender": "ZL3SV-7",
+    "ssid": "7",
+    "callsign": "ZL3SV-7",
+    "inserted_at": "2026-12-30T01:14:04Z",
+    "updated_at": "2026-12-30T01:14:04Z",
+    "region": null,
+    "raw_packet": "ZL3SV-7>APTT4,ZL2ARG-1,WIDE1*,WIDE2-1,qAO,ZL2KB-10:/011104h4106.00S/17258.20E>216/016LEXUS RX450h 4WD Hybrid - Black SUV SE/A=000039",
+    "aprs_messaging": false,
+    "equipment": {
+      "device_model": "TinyTrak",
+      "device_vendor": "Byonics",
+      "device_class": "tracker",
+      "device_identifier": "APTT4"
+    }
+  }
+}

@@ -1,10 +1,10 @@
 {
     "version": "1.0",
-    "name": "APRS-IS",
-    "description": "Connects to an APRS-IS server, collects amateur radio station position reports matching a configurable filter, and posts the stations to the map as CoT features.",
+    "name": "APRS Stations",
+    "description": "Plots the newest position of each listed APRS station, looked up one callsign at a time on aprs.me. The stations are resubmitted on every run, so they stay on the map between lookups.",
     "compute": {
-        "memory": 1024,
-        "timeout": 360
+        "memory": 512,
+        "timeout": 30
     },
     "permissions": [
         {
@@ -16,10 +16,10 @@
     "invocations": {
         "incoming": {
             "schedule": {
-                "description": "Connects to APRS-IS for about five minutes per run, collecting station position reports, then submits the stations seen.",
+                "description": "Runs every 15 seconds and submits the stations it holds, which keeps their markers current. aprs.me is only requested for a station every REFRESH_INTERVAL seconds (60 by default).",
                 "default": {
                     "enabled": true,
-                    "schedule": "rate(6 minutes)"
+                    "schedule": "rate(15 seconds)"
                 }
             }
         }
