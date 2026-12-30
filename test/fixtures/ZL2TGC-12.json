@@ -1,0 +1,36 @@
+{
+  "data": {
+    "id": "14900cbd-f418-faa9-f3c2-6eda1fbb5101",
+    "message": null,
+    "position": {
+      "speed": 10.0,
+      "course": 266,
+      "altitude": 0.0,
+      "latitude": -40.89,
+      "longitude": 175.01
+    },
+    "timestamp": null,
+    "path": "WIDE1-1,WIDE2-1,qAO,ZL2KB-10",
+    "symbol": {
+      "code": "k",
+      "table_id": "/"
+    },
+    "comment": "'|3",
+    "data_type": "mic_e",
+    "destination": "TP53T0",
+    "received_at": "2026-12-30T01:02:41Z",
+    "has_position": true,
+    "weather": null,
+    "base_callsign": "ZL2TGC",
+    "information_field": "`gXXm\"^k/'\"3r}!w0y!|3",
+    "sender": "ZL2TGC-12",
+    "ssid": "12",
+    "callsign": "ZL2TGC-12",
+    "inserted_at": "2026-12-30T01:02:41Z",
+    "updated_at": "2026-12-30T01:02:41Z",
+    "region": null,
+    "raw_packet": "ZL2TGC-12>TP53T0,WIDE1-1,WIDE2-1,qAO,ZL2KB-10:`gXXm\"^k/'\"3r}!w0y!|3",
+    "aprs_messaging": false,
+    "equipment": null
+  }
+}

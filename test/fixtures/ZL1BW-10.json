@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "286e4326-2b7a-adc7-62ab-8c7cf44f55e6",
+    "message": null,
+    "position": {
+      "speed": 2.9960194991849343,
+      "course": 152,
+      "altitude": -7.0,
+      "latitude": -43.54,
+      "longitude": 172.66
+    },
+    "timestamp": null,
+    "path": "MARLY-1,WIDE1*,WIDE2,qAS,ZL2BAU-10",
+    "symbol": {
+      "code": "[",
+      "table_id": "/"
+    },
+    "comment": "",
+    "data_type": "position_with_message",
+    "destination": "APRDF3",
+    "received_at": "2026-12-30T00:44:45Z",
+    "has_position": true,
+    "weather": null,
+    "base_callsign": "ZL1BW",
+    "information_field": "=/dNmIz-1D[G3C/A=-00007",
+    "sender": "ZL1BW-10",
+    "ssid": "10",
+    "callsign": "ZL1BW-10",
+    "inserted_at": "2026-12-30T00:44:45Z",
+    "updated_at": "2026-12-30T00:44:45Z",
+    "region": null,
+    "raw_packet": "ZL1BW-10>APRDF3,MARLY-1,WIDE1*,WIDE2,qAS,ZL2BAU-10:=/dNmIz-1D[G3C/A=-00007",
+    "aprs_messaging": true,
+    "equipment": {
+      "device_model": "RadioFoundry firmware",
+      "device_vendor": "RadioFoundry",
+      "device_contact": "https://github.com/RadioFoundry/RadioFoundry",
+      "device_class": "ht",
+      "device_identifier": "APRDF3"
+    }
+  }
+}

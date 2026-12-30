@@ -1,0 +1,32 @@
+{
+  "data": {
+    "id": "cf18bc0a-ce70-9e2d-3e07-f199dbc4a4c8",
+    "message": null,
+    "position": null,
+    "timestamp": null,
+    "path": "ZL2ARG-1,WIDE1*,WIDE2-1,qAO,ZL2KB-10",
+    "symbol": null,
+    "comment": null,
+    "data_type": "telemetry",
+    "destination": "APTT4",
+    "received_at": "2026-12-30T01:14:05Z",
+    "has_position": false,
+    "weather": null,
+    "base_callsign": "ZL2PO",
+    "information_field": "T#078,133,132,255,059,043,01001011",
+    "sender": "ZL2PO-8",
+    "ssid": "8",
+    "callsign": "ZL2PO-8",
+    "inserted_at": "2026-12-30T01:14:05Z",
+    "updated_at": "2026-12-30T01:14:05Z",
+    "region": null,
+    "raw_packet": "ZL2PO-8>APTT4,ZL2ARG-1,WIDE1*,WIDE2-1,qAO,ZL2KB-10:T#078,133,132,255,059,043,01001011",
+    "aprs_messaging": false,
+    "equipment": {
+      "device_model": "TinyTrak",
+      "device_vendor": "Byonics",
+      "device_class": "tracker",
+      "device_identifier": "APTT4"
+    }
+  }
+}
