@@ -377,7 +377,7 @@ test('stationFeature builds the CoT feature of a station', async () => {
         'Course: 209°',
         'Altitude: 338 m (1109 ft)',
         'Comment: 35C Fortuner',
-        'Symbol: /j',
+        'Symbol: Jeep (/j)',
         'Device: OpenTracker (Argent Data Systems)',
         'Packet type: position',
         `Raw: ${p.raw}`

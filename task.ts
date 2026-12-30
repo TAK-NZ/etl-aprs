@@ -1,6 +1,7 @@
 import { Static, Type, TSchema } from '@sinclair/typebox';
 import ETL, { Event, Feature, SchemaType, handler as internal, local, InvocationType, DataFlowType, fetch } from '@tak-ps/etl';
 import { readFileSync } from 'node:fs';
+import { symbolName } from './symbols.js';
 
 type InputFeature = Static<typeof Feature.InputFeature>;
 
@@ -415,7 +416,11 @@ export function remarks(station: string, packet: Packet, heard: Heard | undefine
 
     const comment = cleanComment(packet);
     if (comment) lines.push(`Comment: ${comment}`);
-    if (packet.symbol) lines.push(`Symbol: ${packet.symbolTable ?? ''}${packet.symbol}`);
+    if (packet.symbol) {
+        const id = `${packet.symbolTable ?? ''}${packet.symbol}`;
+        const name = symbolName(packet.symbolTable, packet.symbol);
+        lines.push(`Symbol: ${name ? `${name} (${id})` : id}`);
+    }
     if (packet.device) lines.push(`Device: ${packet.device}`);
     lines.push(`Packet type: ${packet.dataType}`);
     if (packet.raw) lines.push(`Raw: ${packet.raw}`);

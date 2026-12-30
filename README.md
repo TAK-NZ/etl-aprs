@@ -78,7 +78,7 @@ Set these on the layer in CloudTAK. A layer you create from this image gets them
 | Altitude | In metres (aprs.me gives feet). When aprs.me has none, the `/A=` value in the raw packet is used. Without either, 9999999 (shown as unknown) |
 | `speed` | In m/s (aprs.me gives knots). Left out when unknown |
 | `course` | Degrees. Left out when the speed is unknown or below 1 knot, and when it is 0 (unknown in APRS), because trackers keep sending the last course while they stand still |
-| Remarks | Callsign, when and how long ago the position was received, speed, course, altitude, comment, symbol, device, packet type and the raw packet. `Last heard` appears when a newer packet without a position (telemetry, status) came after the position |
+| Remarks | Callsign, when and how long ago the position was received, speed, course, altitude, comment, symbol (as `Car (/>)`: the name, then the table id and code as received; only the table id and code when the symbol has no name), device, packet type and the raw packet. `Last heard` appears when a newer packet without a position (telemetry, status) came after the position |
 | Comment | The comment of the packet without control characters, at most 200 characters. For Mic-E packets the leading type character and trailing `\|...` telemetry are removed, and the text is only shown when it holds at least 3 letters or digits in a row |
 | `marti_archive` | `false`, so TAK Server does not store every resubmission. It keeps no position history of these stations |
 | Link | `https://aprs.me/info/<Station>` |

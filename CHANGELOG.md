@@ -12,6 +12,7 @@ All notable changes to this project will be documented in this file.
 - Altitude from the `/A=` value in the raw packet when aprs.me did not read it (OpenTracker), and removal of that value from the comment
 - Cleaning of Mic-E comments: the type character and `|...` telemetry are cut and leftovers such as `_%` are hidden, while text such as `MOBILE ON 2M` is kept
 - The no-GPS-fix positions (0, 0) and (50, -3) are ignored
+- The symbol in the remarks has a name: `Symbol: Car (/>)` instead of `Symbol: />`. The names come from a static table of the APRS primary and alternate symbol tables (`symbols.ts`). An overlay character is read as the alternate table and shown as received (`Car (A>)`). A reserved or unknown symbol shows only the table id and code. The metadata fields `symbol` and `symbol_table` are unchanged
 - A link to the station on aprs.me, and the age of the position and the last packet heard in the remarks
 - Test fixtures of seven real stations (latitude and longitude rounded to 2 decimals) with tests for the helpers, the run flow (18 cases), the settings schema and the manifest
 ### Changed
