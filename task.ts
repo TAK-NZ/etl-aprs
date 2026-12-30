@@ -27,7 +27,8 @@ export const DEFAULT_RETRY_AFTER_MS = 60000;
 export const MAX_RETRY_AFTER_MS = 900000;
 /** Iconset that the `IconsetPath` of a station is relative to when it carries no iconset of its own (same as etl-inreach) */
 export const ICONSET_UUID = 'de450cbf-2ffc-47fb-bd2b-ba2db89b035e';
-export const DEFAULT_ICON = 'ad78aafb-83a6-4c07-b2b9-a897a8b6a38f:Shapes/triangle';
+/** Icon of a station without `IconsetPath`: `Lifelines/communications_responder-communications.png` of the iconset `ICONSET_UUID` (Responder Icons) */
+export const DEFAULT_ICON = `${ICONSET_UUID}:Lifelines/communications_responder-communications`;
 /** Altitude that clients show as unknown (`--`), the same value etl-metservice-weatherstations uses */
 export const UNKNOWN_ALTITUDE = 9999999;
 /** Positions that trackers send without a GPS fix. aprs.me hides them on its map too */
@@ -37,7 +38,7 @@ const StationItem = Type.Object({
     Station: Type.String({ description: 'APRS callsign with SSID, e.g. ZL1BW-10' }),
     CallSign: Type.Optional(Type.String({ description: 'Callsign shown in TAK. Leave blank to use the APRS callsign' })),
     CoTType: Type.Optional(Type.String({ description: 'CoT type override. Leave blank to use COT_TYPE' })),
-    IconsetPath: Type.Optional(Type.String({ description: 'Custom icon, chosen with the icon picker. Leave blank for the default icon', '@widget': 'icon' }))
+    IconsetPath: Type.Optional(Type.String({ description: 'Custom icon, chosen with the icon picker. Leave blank for the communications responder icon', '@widget': 'icon' }))
 }, {
     description: 'APRS stations to plot',
     display: 'table'

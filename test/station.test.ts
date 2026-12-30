@@ -344,6 +344,7 @@ test('iconFor accepts what the icon picker stores and the etl-inreach path', () 
     assert.equal(iconFor('Lifelines/communications_infrastructure-gray-halo.png'), `${ICONSET_UUID}:Lifelines/communications_infrastructure-gray-halo.png`);
     // Unset, or emptied with the trash button of the picker
     assert.equal(iconFor(undefined), DEFAULT_ICON);
+    assert.equal(DEFAULT_ICON, 'de450cbf-2ffc-47fb-bd2b-ba2db89b035e:Lifelines/communications_responder-communications');
     assert.equal(iconFor(''), DEFAULT_ICON);
     assert.equal(iconFor('  '), DEFAULT_ICON);
 });

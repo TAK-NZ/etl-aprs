@@ -21,7 +21,7 @@ All notable changes to this project will be documented in this file.
 - `marti_archive` is `false`, so TAK Server does not archive every resubmission
 - An unknown altitude is sent as 9999999 (unknown) instead of 0
 - `course` is only sent for a speed of 1 knot or more
-- A station without `CallSign` keeps the name `<Station> (APRS)` and a station without `IconsetPath` the triangle icon, as in 1.x
+- A station without `CallSign` keeps the name `<Station> (APRS)` and a station without `IconsetPath` the icon `Lifelines/communications_responder-communications` (iconset `de450cbf-2ffc-47fb-bd2b-ba2db89b035e`, Responder Icons) instead of the triangle of 1.x
 - Dependencies: `npm outdated` shows no newer release of any runtime or dev dependency than the ones installed (`@tak-ps/etl` 11.6.0 is the latest). TypeScript stays on 6.0.3 although 7.1.2 is out, because the latest `typescript-eslint` 8.79.0 only supports TypeScript below 6.1. `npm audit` and `npm audit --production` report 0 vulnerabilities
 - Major version bumps in this release: Node.js 24 to 26 (Docker base image `public.ecr.aws/lambda/nodejs:26` and `node-version` 26 in the GitHub workflows, `engines` still `>= 24`). No dependency changed its major version. GitHub Actions were already at their latest major versions
 ### Removed

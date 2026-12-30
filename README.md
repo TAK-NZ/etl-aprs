@@ -45,7 +45,7 @@ Add the stations to `APRS_STATIONS`:
 | `Station` | APRS callsign with SSID, for example `ZL1BW-10`. `ZL1BW` and `ZL1BW-10` are different stations. Lower case is accepted. Entries that cannot be a callsign (empty, or containing `/ ? # %` or spaces) are ignored, and the first of a duplicate is used |
 | `CallSign` | Optional. Callsign shown in TAK. Without it the marker is called `<Station> (APRS)` |
 | `CoTType` | Optional. CoT type of this station. Without it `COT_TYPE` is used |
-| `IconsetPath` | Optional. Icon of this station. CloudTAK shows an icon picker for this field, which stores `<iconset uid>/<folder>/<name>`. A path without an iconset uid (`Lifelines/communications_infrastructure-gray-halo.png`, as used by etl-inreach) is taken from the iconset `de450cbf-2ffc-47fb-bd2b-ba2db89b035e`. Without it a triangle is used |
+| `IconsetPath` | Optional. Icon of this station. CloudTAK shows an icon picker for this field, which stores `<iconset uid>/<folder>/<name>`. A path without an iconset uid (`Lifelines/communications_infrastructure-gray-halo.png`, as used by etl-inreach) is taken from the iconset `de450cbf-2ffc-47fb-bd2b-ba2db89b035e`. Without it the icon `Lifelines/communications_responder-communications` of that iconset is used |
 
 ### Settings
 | Setting | Description | Default |
