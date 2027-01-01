@@ -175,6 +175,6 @@ npm test
 The tests in `test/` use captured aprs.me responses of seven stations (`test/fixtures`). Their latitude and longitude are rounded to 2 decimals, and so is the position inside the raw packets.
 
 ## License
-TAK.NZ is distributed under [AGPL-3.0-only](LICENSE)
 
-Copyright (C) 2025 - Christian Elsen, Team Awareness Kit New Zealand (TAK.NZ)
+TAK.NZ is distributed under [AGPL-3.0-only](LICENSE)\
+Copyright (C) 2025-2027 - Christian Elsen, Team Awareness Kit New Zealand (TAK.NZ)
